@@ -19,6 +19,7 @@ Orangehrm-dev-environment is a development environment for [OrangeHRM](https://w
 
 # How to create virtual host ?
 For the environment, virtual hosts are automated (only for orangehrm system instances).Automated virtual host will be your main directory name. To use automated virtual hosts follow the below steps.
+
 1. your directory path should match to `/var/www/html/YOUR_DIR_NAME/symfony` in container. (here /var/www/html direcoty is ohrm_dev directory in host machine)
 2. add the line `127.0.0.1 YOUR_DIR_NAME` to /etc/hosts in your host machine.
 3. restart containers if needed (run `docker-compose restart`).
@@ -28,6 +29,7 @@ For the environment, virtual hosts are automated (only for orangehrm system inst
 In order to use localhost and docker container both at the same time you need to change the exposed ports of `dev_web` container. By default `dev_web` container exposes port 80 as 80 and port 443 as 443 to host machine.
 
 As an example let's expose port 8080 instead of port 80 and expose port 7070 instead of port 443. To do this change the _ports:_ section under dev_web key in docker-compose.yml .
+
 change 
 ```
 ports:
@@ -46,6 +48,8 @@ _**Note** -  please do not use the port 9090, since it is used by phpmyadmin con
 
 # How to change web root directory
 Change the mounted volume path of web root to your own directory under dev_web -> volumes key in docker-compose.yml.
+
+change
 ```
 volumes:
       - ./ohrm_dev:/var/www/html
@@ -58,6 +62,5 @@ volumes:
 
 # How to change configuration files
 You can find all the configuration files in `/config` folder. Configuration files related to apache, mysql-client, mysql-server and php are available in there. If you want, you can change them and make sure to restart containers after the changes.
-
 # How to view log files
 Log files related to each containers and included software tools are located in `/logs` directory. Also you can view container log by running `docker logs <containerID>`.
