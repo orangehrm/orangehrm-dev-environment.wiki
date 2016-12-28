@@ -9,13 +9,13 @@ Orangehrm-dev-environment is a development environment for [OrangeHRM](https://w
 4. disable ports 80 and 443 if they are used by your localhost (or follow the guide for _how to use both localhost and docker container ?_)
 4. run the command `docker-compose up -d`
 5. run `docker ps` and make sure `dev_web` , `dev_mysql` and `dev_phpmyadmin` containers are up and running.
-6. access to phpmyadmin by running (`localhost:9090`)
+6. access to phpmyadmin through browser (`localhost:9090`)
 
 # How to install orangehrm eagle-core ?
 1. get a checkout from `https://repos.orangehrm.com/enterprise/branch/eagle-core/` into the `ohrm_dev` directory
-2. add a virtual host (folloew the guide for _how to create virtual host ?_ ) for your directory
+2. add a virtual host (follow the guide for _how to create virtual host ?_ ) for your directory
 3. access from the browser (`https://vhost`)
-
+4. continue the usual installation
 # How to create virtual host ?
 For the environment, virtual hosts are automated (only for orangehrm system instances).Automated virtual host will be your main directory name. To use automated virtual hosts follow the below steps.
 1. your directory path should match to `/var/www/html/YOUR_DIR_NAME/symfony` in container. (here /var/www/html direcoty is ohrm_dev directory in host machine)
