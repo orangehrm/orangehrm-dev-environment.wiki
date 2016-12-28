@@ -16,6 +16,7 @@ Orangehrm-dev-environment is a development environment for [OrangeHRM](https://w
 2. add a virtual host (follow the guide for _how to create virtual host ?_ ) for your directory
 3. access from the browser (`https://vhost`)
 4. continue the usual installation
+
 # How to create virtual host ?
 For the environment, virtual hosts are automated (only for orangehrm system instances).Automated virtual host will be your main directory name. To use automated virtual hosts follow the below steps.
 1. your directory path should match to `/var/www/html/YOUR_DIR_NAME/symfony` in container. (here /var/www/html direcoty is ohrm_dev directory in host machine)
