@@ -11,7 +11,7 @@ Orangehrm-dev-environment is a development environment for [OrangeHRM](https://w
 5. run `docker ps` and make sure `dev_web` , `dev_mysql` and `dev_phpmyadmin` containers are up and running.
 6. access to phpmyadmin through browser (`localhost:9090`)
 
-**Note** - For video tutorials [click here](https://www.youtube.com/watch?v=5CWRY0-KZb0&list=PLUISqLWW-TB746M49LMh2G1aO8AiCjEcW)
+**Note** - For video tutorial [click here](https://www.youtube.com/watch?v=fURFe-tARyk)
 # How to install orangehrm eagle-core ?
 1. get a checkout from `https://repos.orangehrm.com/enterprise/branch/eagle-core/` into the `ohrm_dev` directory
 2. add a virtual host (follow the guide for _how to create virtual host ?_ ) for your directory
