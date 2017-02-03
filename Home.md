@@ -3,7 +3,7 @@ Welcome to the orangehrm-dev-environment wiki!
 Orangehrm-dev-environment is a development environment for [OrangeHRM](https://www.orangehrm.com/) that is created using docker. This environment use three containers from [orangehrm-dev-image](https://hub.docker.com/r/orangehrm/orangehrm-dev-image/), [mysql-5.5-image](https://hub.docker.com/_/mysql/) and [phpmyadmin-image](https://hub.docker.com/r/phpmyadmin/phpmyadmin/). More information about each container can be found in their official docker-hub repositories. Please read carefully [readme](https://github.com/orangehrm/orangehrm-dev-environment/blob/master/README.md) file provided for the repository.
 
 # How to set up ?
-1. download the [latest release](https://github.com/orangehrm/orangehrm-qa-environment/releases).
+1. download the [latest release](https://github.com/orangehrm/orangehrm-dev-environment/releases).
 2. extract it anywhere you want. (make sure the [prerequisites](https://github.com/orangehrm/orangehrm-dev-environment/blob/master/README.md) are available in your host machine)
 3. open terminal and go to the extracted directory.
 4. disable ports 80 and 443 if they are used by your localhost (or follow the guide for _how to use both localhost and docker container ?_)
