@@ -44,7 +44,7 @@ ports:
       - "8080:80"
 ```
 
-Once changing the compose settings, docker composer should be restarted to get the changes applied.
+Once changing the compose settings, docker compose should be restarted to get the changes applied.
 
 ```
 docker-compose up -d
