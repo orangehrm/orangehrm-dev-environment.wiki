@@ -43,6 +43,12 @@ ports:
       - "7070:443"
       - "8080:80"
 ```
+
+Once changing the compose settings, docker composer should be restarted to get the changes applied.
+
+```
+docker-compose up -d
+```
 Now access from browser by typing `https://vhost:7070`.
 
 _**Note** -  please do not use the port 9090, since it is used by phpmyadmin container._
