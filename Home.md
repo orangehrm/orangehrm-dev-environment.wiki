@@ -13,7 +13,7 @@ Orangehrm-dev-environment is a development environment for [OrangeHRM](https://w
 
 **Note** - For video tutorial [click here](https://www.youtube.com/watch?v=fURFe-tARyk)
 # How to install orangehrm eagle-core ?
-1. get a checkout from `https://repos.orangehrm.com/enterprise/branch/eagle-core/` into the `ohrm_dev` directory
+1. get a checkout into the `ohrm_dev` directory
 2. add a virtual host (follow the guide for _how to create virtual host ?_ ) for your directory
 3. access from the browser (`https://vhost`)
 4. continue the usual installation
