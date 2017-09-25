@@ -3,8 +3,8 @@ Users can add new virtualhost configurations for the dev environment.
 Location of the configurations - /etc/httpd/sites-available/
 
 Example conf file:
-`
-<VirtualHost *:443>
+
+`<VirtualHost *:443>
   ServerAdmin webmaster@orangehrm.com
   VirtualDocumentRoot /var/www/html/OHRMStandalone/OPENSOURCE/%0/symfony/web
 
@@ -20,8 +20,7 @@ Example conf file:
         Allow from all
     </Directory>
 
-</VirtualHost>
-`
+</VirtualHost>`
 
 Add vhost file to sites-available folder
 Login to docker image :
