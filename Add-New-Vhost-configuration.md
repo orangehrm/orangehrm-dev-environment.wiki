@@ -25,7 +25,14 @@ Example conf file:
 `````````````````````````````````````````````````````````````````````````````````````````````````
 
 Add vhost file to sites-available folder
+
+***
+
 Login to docker image :
-Create symlink to sites-enabled folder
+
+* Create symlink to sites-enabled folder
+`````````````````````````````````````````````````````````````````````````````````````````````````````````
     Eg: sudo ln -s /etc/httpd/sites-available/example.com.conf /etc/httpd/sites-enabled/example.com.conf
-Restart apache service service httpd restart
+`````````````````````````````````````````````````````````````````````````````````````````````````````````
+
+* Restart apache service service httpd restart
