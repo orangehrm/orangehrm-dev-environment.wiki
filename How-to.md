@@ -63,3 +63,20 @@ Login to docker image :
 * From local machine -  mysql -h<10.5.0.5/10.5.0.6/10.5.0.7> -uroot -p1234
 * From phpmyadmin -  URL :http://localhost:9092
 
+## OpenLDAP server Container
+
+### Connect to Ldap database
+
+* From phpldapadmin -  URL :http://localhost:9093
+     user :  cn=admin,dc=orangehrm,dc=com
+     password : admin 
+
+### OrangeHRM application Ldap configuration
+
+* LDAP server address : 10.5.0.22
+* LDAP ports :
+      Ldap  - 389
+      Sldap - 636
+* Anonymous binding - enabled 
+
+
