@@ -68,15 +68,14 @@ Login to docker image :
 ### Connect to Ldap database
 
 * From phpldapadmin -  URL :http://localhost:9093
-     user :  cn=admin,dc=orangehrm,dc=com
-     password : admin 
+     * user :  cn=admin,dc=orangehrm,dc=com
+     * password : admin 
 
 ### OrangeHRM application Ldap configuration
 
 * LDAP server address : 10.5.0.22
-* LDAP ports :
-      Ldap  - 389
-      Sldap - 636
-* Anonymous binding - enabled 
+* LDAP ports
+     * Ldap  - 389  Anonymous binding - enabled 
+     * Sldap - 636
 
 
