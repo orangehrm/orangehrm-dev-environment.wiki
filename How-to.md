@@ -78,4 +78,9 @@ Login to docker image :
      * Ldap  - 389  Anonymous binding - enabled 
      * Sldap - 636
 
+### Dependency management
+* yum is the default dependency manager for centos.
+Eg: yum install <package_name>
+
+* update system - yum update
 
