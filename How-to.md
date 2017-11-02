@@ -84,3 +84,23 @@ Eg: yum install <package_name>
 
 * update system - yum update
 
+### Profiling with Xhprof/Xhgui
+* Xhprof and Xhgui is available for profiling the application and modeling the details
+* Use below command to enable xhgui
+
+  docker-compose  -f docker-compose.yml -f docker-compose.xhgui.yml up -d
+
+* you can enable xhprof in these ways,
+
+ 1. Web: Need to add the following to apache virtual host setting
+
+ php_admin_value auto_prepend_file "/var/www/xhgui/external/header.php"
+ (Note: This can be done by the auto_prepend_file setting in php.ini as well)
+
+ 2. CLI:
+
+ Add a require to the script: require '/var/www/xhgui/external/header.php';
+ or alternatively: use the -d flag when running php:
+
+ php -d auto_prepend_file=/var/www/xhgui/external/header.php symfony o:publish-assets
+
