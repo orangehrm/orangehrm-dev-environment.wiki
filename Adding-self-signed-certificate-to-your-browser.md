@@ -20,6 +20,8 @@ To get your orangehrm instances to be trusted by the browser, you have to follow
 1. Add the file exported above to the certificate store using coreutil
  `certutil -d sql:$HOME/.pki/nssdb -A -t "P,," -n _.orangehrmdev.com -i _.orangehrmdev.com`
 2. Verify that it is added correctly: `certutil -d sql:/home/ruchira/.pki/nssdb -L`
+3. Restart chrome and visit the page (eg: https://trunk.orangehrmdev.com:9056).
+4. It should now show up in green as a trusted site.
 
 ## Import certification authority (Firefox)
 1. Locate your firefox profile and cert file `find $HOME -name 'cert?.db'`
@@ -27,5 +29,4 @@ To get your orangehrm instances to be trusted by the browser, you have to follow
 3. Add the file exported above to the certificate store using coreutil
  `certutil -d $HOME/.mozilla/firefox/c4thvqaq.default -A -t "P,," -n _.orangehrmdev.com -i _.orangehrmdev.com`
 
-11. Restart chrome and visit the page (eg: https://trunk.orangehrmdev.com:9056).
-12. It should now show up in green as a trusted site.
+
