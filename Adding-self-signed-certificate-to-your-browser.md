@@ -8,3 +8,6 @@ To get your orangehrm instances to be trusted by the browser, you have to follow
 4. Click on security tab.
 5. Click "View Certificate" and go to "Details" tab
 6. Click Export.
+7. Install the tool certutil in your host (in ubuntu  sudo apt-get install libnss3-tools)
+8.
+
