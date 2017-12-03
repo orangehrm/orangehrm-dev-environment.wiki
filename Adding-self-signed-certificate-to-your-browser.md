@@ -2,7 +2,7 @@
 The development environment comes with a self signed certificate for the domain *.orangehrmdev.com.
 To get your orangehrm instances to be trusted by the browser, you have to follow the below steps.
 
-1. Checkout to your code to a folder name that follows the pattern *.orangehrmdev.com. Eg: trunk.orangehrmdev.com
+1. Checkout to your code to a folder name that follows the pattern *.orangehrmdev.com. Eg: trunk.orangehrmdev.com. Add trunk.orangehrmdev.com to your host /etc/hosts file `127.0.0.1 localhost trunk.orangehrmdev.com`
 2. Access the instance in your browser (eg: https://trunk.orangehrmdev.com:9056)
 3. When you get the "Your connection is not private" message, go into development tools
 4. Click on security tab.
