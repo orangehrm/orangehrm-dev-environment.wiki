@@ -24,9 +24,6 @@ To get your orangehrm instances to be trusted by the browser, you have to follow
 4. It should now show up in green as a trusted site.
 
 ## Import certification authority (Firefox)
-1. Locate your firefox profile and cert file `find $HOME -name 'cert?.db'`
-2. This will be similar to: .mozilla/firefox/c4thvqaq.default/cert8.db
-3. Add the file exported above to the certificate store using coreutil
- `certutil -d $HOME/.mozilla/firefox/c4thvqaq.default -A -t "P,," -n _.orangehrmdev.com -i _.orangehrmdev.com`
+1.To Do
 
 
